@@ -61,15 +61,17 @@ const Navbar = () => {
     setMenuOpen(false);
   }, [location]);
 
-  const links = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Features", path: "/features" },
-    { name: "Blog", path: "/blog" },
-    { name: "Pricing", path: "/pricing" },
-    { name: "Careers", path: "/careers" },
-    { name: "Contact", path: "/contact" },
-  ];
+const links = [
+  { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
+  { name: "Features", path: "/features" },
+  { name: "Testimonials", path: "/testimonials" }, // Add this line
+  { name: "Blog", path: "/blog" },
+  { name: "Pricing", path: "/pricing" },
+  { name: "Careers", path: "/careers" },
+  { name: "Contact", path: "/contact" },
+];
+
 
   const isActivePath = (path) => {
     if (path === "/") {

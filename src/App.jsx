@@ -16,6 +16,7 @@ import Pricing from "./pages/Pricing";
 import Careers from "./pages/Careers";
 import Post from "./pages/Post";
 import CaseStudiesPage from "./pages/CaseStudiesPage";
+import Testimonials from "./pages/Testimonials";
 const AnimatedRoutes = () => {
   const location = useLocation();
 
@@ -28,7 +29,7 @@ const AnimatedRoutes = () => {
         <Route path="/features" element={<Features />} />
         <Route path="/about" element={<About />} />
         <Route path="/case-studies" element={<CaseStudiesPage />} />
-
+        <Route path="/testimonials" element={<Testimonials />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/careers" element={<Careers />} />
         <Route path="/pricing" element={<Pricing />} />
